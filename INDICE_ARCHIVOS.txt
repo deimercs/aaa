@@ -1,0 +1,184 @@
+═══════════════════════════════════════════════════════════════
+  📦 TECHHIRE - ÍNDICE COMPLETO DE ARCHIVOS
+═══════════════════════════════════════════════════════════════
+
+🎯 CÓDIGO FUENTE
+─────────────────────────────────────────────────────────────
+  📄 sistema-entrevistas-tic-completo.jsx        [45 KB] ⭐⭐⭐
+     → Componente React principal con todas las funcionalidades
+     → 7 competencias (incluyendo Pensamiento Lateral)
+     → 100% responsive (mobile, tablet, desktop)
+     → Panel de ayuda contextual integrado
+
+═══════════════════════════════════════════════════════════════
+
+📚 DOCUMENTACIÓN DE EVALUACIÓN
+─────────────────────────────────────────────────────────────
+  📖 GUIA_EVALUACION_COMPETENCIAS_TIC.md         [50 KB] ⭐⭐⭐
+     → Metodología STAR explicada en detalle
+     → 7 competencias para practicantes
+     → 7 competencias para profesionales
+     → Criterios de evaluación 1-5 con ejemplos
+     → Comportamientos observables por competencia
+     → Red flags y green flags
+     → Guía de uso paso a paso
+
+═══════════════════════════════════════════════════════════════
+
+📖 DOCUMENTACIÓN DEL PROYECTO
+─────────────────────────────────────────────────────────────
+  📄 README.md                                   [7.2 KB] ⭐⭐⭐
+     → Documentación principal del proyecto
+     → Características y funcionalidades
+     → Instrucciones de instalación
+     → Guía de uso
+     → Escalas de evaluación
+     → Screenshots y ejemplos
+
+  📄 LEEME_PRIMERO.txt                           [5.3 KB] ⭐⭐⭐
+     → Documento de bienvenida
+     → Resumen ejecutivo
+     → Inicio rápido (3 opciones)
+     → Características principales
+
+  📄 INDICE_ARCHIVOS.txt                                    ⭐⭐
+     → Este archivo
+     → Índice completo de todos los archivos
+
+═══════════════════════════════════════════════════════════════
+
+🚀 GUÍAS PARA GITHUB
+─────────────────────────────────────────────────────────────
+  📘 PASOS_GITHUB_SIMPLE.txt                     [7.5 KB] ⭐⭐⭐
+     → RECOMENDADO para principiantes
+     → Guía paso a paso con screenshots virtuales
+     → Solución de problemas comunes
+     → Creación de Personal Access Token
+
+  📘 SETUP_GITHUB.md                             [4.6 KB] ⭐⭐
+     → Para usuarios con experiencia en Git
+     → Configuración avanzada
+     → GitHub Pages, protección de ramas
+     → Releases y tags
+     → Badges y topics
+
+  📘 CONTRIBUTING.md                             [3.8 KB] ⭐
+     → Guía para contribuidores
+     → Código de conducta
+     → Proceso de Pull Requests
+     → Estilo de código
+     → Template de issues
+
+═══════════════════════════════════════════════════════════════
+
+🔧 SCRIPTS DE AUTOMATIZACIÓN
+─────────────────────────────────────────────────────────────
+  🐧 comandos-git.sh                             [2.3 KB] ⭐⭐
+     → Script para Linux/Mac
+     → Automatiza configuración de Git
+     → Ejecutable con: bash comandos-git.sh
+
+  🪟 comandos-git.bat                            [1.8 KB] ⭐⭐
+     → Script para Windows
+     → Automatiza configuración de Git
+     → Doble click para ejecutar
+
+═══════════════════════════════════════════════════════════════
+
+⚙️  CONFIGURACIÓN DEL PROYECTO
+─────────────────────────────────────────────────────────────
+  ⚙️  package.json                               [1.2 KB] ⭐⭐⭐
+     → Dependencias del proyecto
+     → Scripts de npm
+     → Metadata del proyecto
+
+  🚫 .gitignore                                  [290 B]  ⭐⭐
+     → Archivos a ignorar en Git
+     → node_modules, build, .env, logs, etc.
+
+  📜 LICENSE                                     [1.1 KB] ⭐⭐
+     → Licencia MIT
+     → Permite uso, modificación y distribución
+
+═══════════════════════════════════════════════════════════════
+
+📊 ESTADÍSTICAS DEL PROYECTO
+─────────────────────────────────────────────────────────────
+  Total de archivos:        11
+  Código fuente:            45 KB
+  Documentación:            ~80 KB
+  Scripts:                  4 KB
+  Tamaño total:             ~130 KB
+
+  Líneas de código JSX:     ~755 líneas
+  Competencias:             7 por nivel (14 total)
+  Preguntas STAR:           21 por nivel (42 total)
+  Criterios de evaluación:  5 niveles detallados
+
+═══════════════════════════════════════════════════════════════
+
+🎯 ARCHIVOS ESENCIALES (DEBES LEER)
+─────────────────────────────────────────────────────────────
+  1️⃣  LEEME_PRIMERO.txt                    ⭐⭐⭐⭐⭐
+  2️⃣  PASOS_GITHUB_SIMPLE.txt              ⭐⭐⭐⭐⭐
+  3️⃣  GUIA_EVALUACION_COMPETENCIAS_TIC.md  ⭐⭐⭐⭐⭐
+  4️⃣  README.md                            ⭐⭐⭐⭐
+
+═══════════════════════════════════════════════════════════════
+
+📂 ESTRUCTURA RECOMENDADA PARA GITHUB
+─────────────────────────────────────────────────────────────
+Organiza tus archivos así antes de subir:
+
+techhire-sistema-entrevistas/
+├── src/
+│   └── sistema-entrevistas-tic-completo.jsx
+├── docs/
+│   ├── GUIA_EVALUACION_COMPETENCIAS_TIC.md
+│   ├── SETUP_GITHUB.md
+│   └── PASOS_GITHUB_SIMPLE.txt
+├── scripts/
+│   ├── comandos-git.sh
+│   └── comandos-git.bat
+├── .gitignore
+├── CONTRIBUTING.md
+├── INDICE_ARCHIVOS.txt
+├── LEEME_PRIMERO.txt
+├── LICENSE
+├── package.json
+└── README.md
+
+═══════════════════════════════════════════════════════════════
+
+🚀 ORDEN RECOMENDADO DE LECTURA
+─────────────────────────────────────────────────────────────
+Para nuevos usuarios:
+
+  1. LEEME_PRIMERO.txt                    (5 min)
+  2. PASOS_GITHUB_SIMPLE.txt              (15 min)
+  3. Subir a GitHub                       (10 min)
+  4. README.md                            (10 min)
+  5. GUIA_EVALUACION_COMPETENCIAS_TIC.md  (30 min)
+
+Total: ~70 minutos hasta estar listo para usar
+
+═══════════════════════════════════════════════════════════════
+
+💡 PRÓXIMOS PASOS
+─────────────────────────────────────────────────────────────
+  ☐ Leer LEEME_PRIMERO.txt
+  ☐ Elegir método para subir a GitHub
+  ☐ Crear repositorio en GitHub
+  ☐ Ejecutar comandos Git
+  ☐ Verificar que todo esté en GitHub
+  ☐ Personalizar README con tu info
+  ☐ Agregar topics al repositorio
+  ☐ ¡Compartir con el mundo!
+
+═══════════════════════════════════════════════════════════════
+
+🎉 ¡TODO LISTO PARA GITHUB!
+
+Desarrollado para mejorar procesos de selección TIC
+
+═══════════════════════════════════════════════════════════════

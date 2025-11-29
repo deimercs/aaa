@@ -1,0 +1,101 @@
+═══════════════════════════════════════════════════════════════
+  📥 CÓMO DESCARGAR Y USAR EL PROYECTO
+═══════════════════════════════════════════════════════════════
+
+Si no puedes descargar archivos individuales, tienes 3 opciones:
+
+═══════════════════════════════════════════════════════════════
+OPCIÓN 1: DESCARGAR ZIP COMPLETO (RECOMENDADO)
+═══════════════════════════════════════════════════════════════
+
+1. Descarga: techhire-completo.zip (60 KB)
+
+2. Extrae el ZIP en una carpeta
+
+3. Abre terminal/CMD en esa carpeta
+
+4. Ejecuta:
+   npm install
+   npm start
+
+5. ¡Listo! Se abre en http://localhost:3000
+
+
+═══════════════════════════════════════════════════════════════
+OPCIÓN 2: CREAR ARCHIVOS MANUALMENTE
+═══════════════════════════════════════════════════════════════
+
+Si el ZIP tampoco funciona, usa estos archivos de texto:
+
+1. PROYECTO_COMPLETO_CODIGO.txt
+   → Contiene TODOS los archivos de código en un solo txt
+   → Copia y pega cada sección en su archivo correspondiente
+
+2. PROYECTO_COMPLETO_DOCS.txt
+   → Contiene toda la documentación
+
+Estos archivos tienen instrucciones claras de cómo crear
+cada archivo en tu computadora.
+
+
+═══════════════════════════════════════════════════════════════
+OPCIÓN 3: USAR GITHUB (SI YA ESTÁ SUBIDO)
+═══════════════════════════════════════════════════════════════
+
+Si subes el proyecto a GitHub primero desde aquí, luego:
+
+1. git clone https://github.com/TU_USUARIO/techhire.git
+2. cd techhire
+3. npm install
+4. npm start
+
+
+═══════════════════════════════════════════════════════════════
+ESTRUCTURA MÍNIMA NECESARIA
+═══════════════════════════════════════════════════════════════
+
+Si creas manualmente, NECESITAS estos archivos:
+
+CARPETA: public/
+  └── index.html
+
+CARPETA: src/
+  ├── index.js
+  ├── index.css
+  ├── App.js
+  └── App.jsx
+
+RAÍZ:
+  ├── package.json
+  ├── tailwind.config.js
+  └── postcss.config.js
+
+Luego: npm install && npm start
+
+
+═══════════════════════════════════════════════════════════════
+CONTENIDO DEL ZIP
+═══════════════════════════════════════════════════════════════
+
+El ZIP incluye:
+- Todos los archivos de código (src/, public/)
+- Configuración (package.json, configs)
+- Documentación completa
+- Scripts de instalación
+- Guías de uso
+
+Total: 27 archivos organizados
+
+
+═══════════════════════════════════════════════════════════════
+PRÓXIMOS PASOS
+═══════════════════════════════════════════════════════════════
+
+1. Descarga techhire-completo.zip
+2. Extrae en una carpeta
+3. Abre terminal ahí
+4. npm install
+5. npm start
+6. Lee: INICIO_AQUI.txt
+
+═══════════════════════════════════════════════════════════════

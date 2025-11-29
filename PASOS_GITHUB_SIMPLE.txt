@@ -1,0 +1,152 @@
+═══════════════════════════════════════════════════════════════
+  GUÍA SIMPLE PARA SUBIR TU PROYECTO A GITHUB
+═══════════════════════════════════════════════════════════════
+
+📋 REQUISITOS PREVIOS:
+- Tener cuenta en GitHub (crea una en https://github.com)
+- Tener Git instalado (descarga de https://git-scm.com)
+
+═══════════════════════════════════════════════════════════════
+PASO 1: CREAR REPOSITORIO EN GITHUB
+═══════════════════════════════════════════════════════════════
+
+1. Ve a: https://github.com
+2. Inicia sesión
+3. Haz click en el botón "+" arriba a la derecha
+4. Selecciona "New repository"
+5. Llena los datos:
+   - Repository name: techhire-sistema-entrevistas
+   - Description: Sistema profesional de evaluación de candidatos TIC
+   - Public o Private (tu eliges)
+   - NO marques "Add a README file"
+   - NO marques "Add .gitignore"
+   - NO marques "Choose a license"
+6. Click en "Create repository"
+7. ¡DEJA ESA PÁGINA ABIERTA! La necesitarás en el paso 3
+
+═══════════════════════════════════════════════════════════════
+PASO 2: ABRIR TERMINAL EN TU CARPETA DEL PROYECTO
+═══════════════════════════════════════════════════════════════
+
+WINDOWS:
+- Ve a la carpeta donde guardaste los archivos
+- Shift + Click Derecho en un espacio vacío
+- Selecciona "Abrir ventana de PowerShell aquí" o "Abrir en Terminal"
+
+MAC/LINUX:
+- Abre Terminal
+- Usa el comando cd para ir a tu carpeta:
+  cd /ruta/a/tu/carpeta
+
+═══════════════════════════════════════════════════════════════
+PASO 3: EJECUTAR COMANDOS GIT (COPIA Y PEGA UNO POR UNO)
+═══════════════════════════════════════════════════════════════
+
+Copia y pega CADA comando, presiona ENTER después de cada uno:
+
+1️⃣  Inicializar Git:
+git init
+
+2️⃣  Agregar todos los archivos:
+git add .
+
+3️⃣  Hacer primer commit:
+git commit -m "Initial commit: Sistema TechHire completo"
+
+4️⃣  Renombrar rama a main:
+git branch -M main
+
+5️⃣  Conectar con GitHub (IMPORTANTE: Reemplaza TU_USUARIO):
+git remote add origin https://github.com/TU_USUARIO/techhire-sistema-entrevistas.git
+
+   ⚠️  Reemplaza "TU_USUARIO" con tu nombre de usuario real de GitHub
+   Ejemplo: Si tu usuario es "juanperez", el comando sería:
+   git remote add origin https://github.com/juanperez/techhire-sistema-entrevistas.git
+
+6️⃣  Subir a GitHub:
+git push -u origin main
+
+   Si te pide usuario y contraseña:
+   - Usuario: tu nombre de usuario de GitHub
+   - Contraseña: usa un Personal Access Token (ver abajo)
+
+═══════════════════════════════════════════════════════════════
+¿TE PIDE CONTRASEÑA? CREAR PERSONAL ACCESS TOKEN
+═══════════════════════════════════════════════════════════════
+
+GitHub ya no acepta contraseñas normales. Necesitas un token:
+
+1. Ve a: https://github.com/settings/tokens
+2. Click en "Generate new token" → "Generate new token (classic)"
+3. Dale un nombre: "TechHire Upload"
+4. Marca el checkbox "repo"
+5. Click en "Generate token"
+6. ¡COPIA EL TOKEN! No lo volverás a ver
+7. Úsalo como "contraseña" cuando git te lo pida
+
+═══════════════════════════════════════════════════════════════
+PASO 4: VERIFICAR QUE TODO ESTÁ EN GITHUB
+═══════════════════════════════════════════════════════════════
+
+1. Ve a: https://github.com/TU_USUARIO/techhire-sistema-entrevistas
+2. Deberías ver todos tus archivos
+3. El README.md se mostrará automáticamente
+
+═══════════════════════════════════════════════════════════════
+PASO 5: PERSONALIZAR TU REPOSITORIO (OPCIONAL)
+═══════════════════════════════════════════════════════════════
+
+1. Agregar Topics:
+   - Click en el ícono de engranaje junto a "About"
+   - Agrega: react, entrevistas, reclutamiento, tic, javascript
+
+2. Editar descripción:
+   - Click en el ícono de engranaje junto a "About"
+   - Agrega: "Sistema profesional de evaluación de candidatos TIC"
+   - Marca "Packages" si quieres
+
+3. Crear Release:
+   - Ve a la pestaña "Releases"
+   - Click "Create a new release"
+   - Tag: v1.0.0
+   - Title: "v1.0.0 - Primera Versión Estable"
+   - Describe los cambios
+   - Click "Publish release"
+
+═══════════════════════════════════════════════════════════════
+¡LISTO! TU PROYECTO ESTÁ EN GITHUB
+═══════════════════════════════════════════════════════════════
+
+Comparte tu proyecto:
+🔗 https://github.com/TU_USUARIO/techhire-sistema-entrevistas
+
+═══════════════════════════════════════════════════════════════
+COMANDOS ÚTILES PARA EL FUTURO
+═══════════════════════════════════════════════════════════════
+
+Para actualizar tu código después de hacer cambios:
+
+1. Ver qué archivos cambiaron:
+   git status
+
+2. Agregar cambios:
+   git add .
+
+3. Hacer commit con mensaje descriptivo:
+   git commit -m "Descripción de los cambios"
+
+4. Subir a GitHub:
+   git push
+
+Para descargar cambios de GitHub:
+   git pull
+
+═══════════════════════════════════════════════════════════════
+
+¿PROBLEMAS?
+
+- Error "permission denied": Verifica tu token de acceso
+- Error "repository not found": Verifica que el nombre del repo sea correcto
+- Error "failed to push": Intenta: git pull origin main --rebase, luego git push
+
+═══════════════════════════════════════════════════════════════

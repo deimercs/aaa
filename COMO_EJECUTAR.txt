@@ -1,0 +1,105 @@
+═══════════════════════════════════════════════════════════════
+  ⚡ CÓMO EJECUTAR LA APLICACIÓN - SUPER SIMPLE
+═══════════════════════════════════════════════════════════════
+
+🎯 OPCIÓN 1: AUTOMÁTICO (MÁS FÁCIL)
+─────────────────────────────────────────────────────────────
+
+WINDOWS:
+  1. Doble click en: instalar-y-ejecutar.bat
+  2. Espera que instale (1-2 minutos)
+  3. Se abrirá automáticamente en tu navegador
+  4. ¡Listo!
+
+MAC / LINUX:
+  1. Abre terminal en esta carpeta
+  2. Ejecuta: bash instalar-y-ejecutar.sh
+  3. Espera que instale (1-2 minutos)
+  4. Se abrirá automáticamente en tu navegador
+  5. ¡Listo!
+
+
+═══════════════════════════════════════════════════════════════
+
+🎯 OPCIÓN 2: MANUAL (2 COMANDOS)
+─────────────────────────────────────────────────────────────
+
+Abre terminal/CMD en esta carpeta y ejecuta:
+
+  npm install
+  npm start
+
+¡Listo! Se abrirá en http://localhost:3000
+
+
+═══════════════════════════════════════════════════════════════
+
+❓ ¿NO TIENES NODE.JS?
+─────────────────────────────────────────────────────────────
+
+Descarga e instala desde: https://nodejs.org
+
+Elige la versión LTS (recomendada)
+
+Después de instalar, usa cualquiera de las opciones de arriba
+
+
+═══════════════════════════════════════════════────────────════
+
+🌐 PONER EN LÍNEA (INTERNET)
+─────────────────────────────────────────────────────────────
+
+OPCIÓN MÁS FÁCIL - VERCEL (GRATIS):
+
+  1. Instala Vercel CLI:
+     npm install -g vercel
+
+  2. En esta carpeta ejecuta:
+     vercel
+
+  3. Sigue las instrucciones (login)
+
+  4. ¡Tu app estará en línea!
+     URL: https://tu-proyecto.vercel.app
+
+
+OPCIÓN 2 - NETLIFY (GRATIS):
+
+  1. Crea build:
+     npm run build
+
+  2. Arrastra carpeta /build a:
+     https://app.netlify.com/drop
+
+  3. ¡Listo!
+
+
+═══════════════════════════════════════════════════════════════
+
+🐛 PROBLEMAS COMUNES
+─────────────────────────────────────────────────────────────
+
+Problema: "node no se reconoce como comando"
+✅ Solución: Instala Node.js desde https://nodejs.org
+
+Problema: "Puerto 3000 ya en uso"
+✅ Solución: Ejecuta: PORT=3001 npm start
+
+Problema: Pantalla blanca
+✅ Solución: Verifica que instalaste todas las dependencias
+            Ejecuta: npm install
+
+
+═══════════════════════════════════════════════════════════════
+
+📖 MÁS INFORMACIÓN
+─────────────────────────────────────────────────────────────
+
+Lee: INSTALACION_RAPIDA.txt (para más detalles)
+
+
+═══════════════════════════════════════════════════════════════
+
+🎉 ¡DISFRUTA DE TECHHIRE!
+
+═══════════════════════════════════════════════════════════════

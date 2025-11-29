@@ -1,0 +1,216 @@
+═══════════════════════════════════════════════════════════════
+  🚀 INSTALACIÓN Y EJECUCIÓN RÁPIDA
+═══════════════════════════════════════════════════════════════
+
+📋 REQUISITOS PREVIOS:
+  ✓ Node.js 16 o superior instalado
+  ✓ npm (viene con Node.js)
+
+Verificar instalación:
+  node --version
+  npm --version
+
+═══════════════════════════════════════════════════════════════
+OPCIÓN 1: EJECUCIÓN LOCAL (DESARROLLO)
+═══════════════════════════════════════════════════════════════
+
+1️⃣  INSTALAR DEPENDENCIAS:
+   
+   npm install
+
+   Esto instalará:
+   - react, react-dom
+   - lucide-react (iconos)
+   - tailwindcss
+   - react-scripts
+
+
+2️⃣  INICIAR EN MODO DESARROLLO:
+
+   npm start
+
+   Se abrirá automáticamente en: http://localhost:3000
+
+
+3️⃣  ¡LISTO! La aplicación está corriendo
+
+
+═══════════════════════════════════════════════════════════════
+OPCIÓN 2: BUILD PARA PRODUCCIÓN
+═══════════════════════════════════════════════════════════════
+
+1️⃣  INSTALAR DEPENDENCIAS (si no lo hiciste):
+   
+   npm install
+
+
+2️⃣  CREAR BUILD DE PRODUCCIÓN:
+
+   npm run build
+
+   Esto creará una carpeta /build con archivos optimizados
+
+
+3️⃣  SERVIR LA APLICACIÓN:
+
+   Opción A - Con servidor simple:
+     npm install -g serve
+     serve -s build
+
+   Opción B - Subir /build a tu hosting favorito:
+     - Netlify
+     - Vercel
+     - GitHub Pages
+     - Firebase Hosting
+
+
+═══════════════════════════════════════════════════════════════
+ESTRUCTURA DEL PROYECTO
+═══════════════════════════════════════════════════════════════
+
+techhire-sistema-entrevistas/
+├── public/
+│   └── index.html              (HTML principal)
+├── src/
+│   ├── index.js                (Entry point)
+│   ├── index.css               (Estilos Tailwind)
+│   ├── App.js                  (Wrapper)
+│   └── App.jsx                 (Componente principal)
+├── docs/
+│   └── GUIA_EVALUACION_COMPETENCIAS_TIC.md
+├── .gitignore
+├── package.json
+├── tailwind.config.js
+├── postcss.config.js
+├── README.md
+└── INSTALACION_RAPIDA.txt      (Este archivo)
+
+
+═══════════════════════════════════════════════════════════════
+COMANDOS DISPONIBLES
+═══════════════════════════════════════════════════════════════
+
+npm start        → Inicia servidor desarrollo (localhost:3000)
+npm run build    → Crea build producción
+npm test         → Ejecuta tests (si existen)
+npm run eject    → Expone configuración (¡irreversible!)
+
+
+═══════════════════════════════════════════════════════════════
+SOLUCIÓN DE PROBLEMAS COMUNES
+═══════════════════════════════════════════════════════════════
+
+❌ Error: "Could not find index.html"
+   ✅ Verifica que existe: public/index.html
+
+❌ Error: "Module not found: Can't resolve 'lucide-react'"
+   ✅ Ejecuta: npm install lucide-react
+
+❌ Error: "Tailwind classes not working"
+   ✅ Verifica que existe: tailwind.config.js
+   ✅ Verifica que src/index.css tiene @tailwind directives
+
+❌ Puerto 3000 ya en uso
+   ✅ Usa otro puerto: PORT=3001 npm start
+   ✅ O mata el proceso en puerto 3000
+
+❌ Errores de permisos en npm install
+   ✅ Linux/Mac: sudo npm install
+   ✅ Windows: Ejecutar terminal como administrador
+
+
+═══════════════════════════════════════════════════════════════
+DEPLOYMENT A VERCEL (RECOMENDADO)
+═══════════════════════════════════════════════════════════════
+
+Vercel es la forma MÁS FÁCIL de deployar:
+
+1️⃣  Instala Vercel CLI:
+   npm install -g vercel
+
+2️⃣  En la carpeta del proyecto:
+   vercel
+
+3️⃣  Sigue las instrucciones (login, configuración)
+
+4️⃣  ¡Tu app estará en línea en minutos!
+   URL: https://tu-proyecto.vercel.app
+
+
+Alternativa sin CLI:
+1. Sube proyecto a GitHub
+2. Ve a https://vercel.com
+3. Import repository
+4. Deploy automático
+
+
+═══════════════════════════════════════════════════════════════
+DEPLOYMENT A NETLIFY
+═══════════════════════════════════════════════════════════════
+
+1️⃣  Crea build:
+   npm run build
+
+2️⃣  Arrastra carpeta /build a: https://app.netlify.com/drop
+
+   O usa Netlify CLI:
+   npm install -g netlify-cli
+   netlify deploy --prod
+
+
+═══════════════════════════════════════════════════════════════
+VARIABLES DE ENTORNO (OPCIONAL)
+═══════════════════════════════════════════════════════════════
+
+Si quieres usar variables de entorno:
+
+1. Crea archivo: .env
+
+2. Agrega variables (deben empezar con REACT_APP_):
+   REACT_APP_API_URL=https://api.ejemplo.com
+   REACT_APP_VERSION=1.0.0
+
+3. Usa en código:
+   const apiUrl = process.env.REACT_APP_API_URL
+
+
+═══════════════════════════════════════════════════════════════
+PRÓXIMOS PASOS
+═══════════════════════════════════════════════════════════════
+
+✅ Ejecuta: npm install
+✅ Ejecuta: npm start
+✅ Abre: http://localhost:3000
+✅ Lee: GUIA_EVALUACION_COMPETENCIAS_TIC.md
+✅ Prueba el sistema con candidatos ficticios
+✅ Personaliza según tus necesidades
+
+
+═══════════════════════════════════════════════════════════════
+PERSONALIZACIÓN
+═══════════════════════════════════════════════════════════════
+
+Para personalizar:
+
+📝 Colores:
+   Edita: src/App.jsx
+   Busca: from-purple-600 to-indigo-700
+   Cambia por tus colores preferidos de Tailwind
+
+📝 Competencias:
+   Edita: src/App.jsx
+   Busca: COMP_PRACTICANTES o COMP_EXPERIMENTADOS
+   Modifica competencias y preguntas
+
+📝 Textos:
+   Edita: src/App.jsx
+   Busca el texto que quieras cambiar
+
+
+═══════════════════════════════════════════════════════════════
+
+🎉 ¡LISTO PARA EMPEZAR!
+
+Cualquier duda, consulta la documentación completa en README.md
+
+═══════════════════════════════════════════════════════════════

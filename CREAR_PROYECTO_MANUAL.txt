@@ -1,0 +1,149 @@
+═══════════════════════════════════════════════════════════════
+  📝 CÓMO CREAR EL PROYECTO MANUALMENTE
+═══════════════════════════════════════════════════════════════
+
+Si no puedes descargar el ZIP, sigue estos pasos para crear
+el proyecto desde cero en tu computadora.
+
+═══════════════════════════════════════════════════════════════
+PASO 1: CREAR CARPETAS Y ESTRUCTURA
+═══════════════════════════════════════════════════════════════
+
+1. Crea una carpeta llamada: techhire-sistema-entrevistas
+
+2. Dentro, crea esta estructura:
+
+techhire-sistema-entrevistas/
+├── public/
+├── src/
+└── docs/
+
+
+═══════════════════════════════════════════════════════════════
+PASO 2: CREAR ARCHIVOS EN public/
+═══════════════════════════════════════════════════════════════
+
+Archivo: public/index.html
+────────────────────────────────────────
+
+Contenido:
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#7c3aed" />
+    <meta name="description" content="Sistema profesional de evaluación de candidatos TIC" />
+    <title>TechHire - Sistema de Evaluación TIC</title>
+  </head>
+  <body>
+    <noscript>Necesitas habilitar JavaScript</noscript>
+    <div id="root"></div>
+  </body>
+</html>
+
+
+═══════════════════════════════════════════════════════════════
+PASO 3: CREAR ARCHIVOS EN src/
+═══════════════════════════════════════════════════════════════
+
+Los archivos de src/ son LARGOS. Tienes 2 opciones:
+
+OPCIÓN A: Descarga individual desde los links que te di
+OPCIÓN B: Los copio en mensajes separados si me lo pides
+
+Necesitas crear:
+- src/index.js
+- src/index.css  
+- src/App.js
+- src/App.jsx (el más largo, 750 líneas)
+
+
+═══════════════════════════════════════════════════════════════
+PASO 4: ARCHIVOS DE CONFIGURACIÓN EN RAÍZ
+═══════════════════════════════════════════════════════════════
+
+Archivo: package.json
+────────────────────────────────────────
+
+{
+  "name": "techhire-sistema-entrevistas",
+  "version": "1.0.0",
+  "description": "Sistema profesional de evaluación TIC",
+  "homepage": ".",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  }
+}
+
+
+Archivo: tailwind.config.js
+────────────────────────────────────────
+
+module.exports = {
+  content: ["./src/**/*.{js,jsx,ts,tsx}"],
+  theme: { extend: {} },
+  plugins: [],
+}
+
+
+Archivo: postcss.config.js
+────────────────────────────────────────
+
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+
+
+Archivo: .gitignore
+────────────────────────────────────────
+
+node_modules/
+/build
+.DS_Store
+.env.local
+*.log
+
+
+═══════════════════════════════════════════════════════════════
+PASO 5: INSTALAR Y EJECUTAR
+═══════════════════════════════════════════════════════════════
+
+1. Abre terminal en la carpeta techhire-sistema-entrevistas/
+
+2. Ejecuta:
+   npm install
+
+3. Luego:
+   npm start
+
+4. Se abre en http://localhost:3000
+
+
+═══════════════════════════════════════════════════════════════
+¿NECESITAS LOS ARCHIVOS src/?
+═══════════════════════════════════════════════════════════════
+
+Son 4 archivos que necesitas crear en src/:
+
+Dime si quieres que te los proporcione uno por uno para copiar/pegar
+
+O mejor aún, intenta descargar el ZIP completo que tiene todo:
+techhire-completo.zip
+
+═══════════════════════════════════════════════════════════════

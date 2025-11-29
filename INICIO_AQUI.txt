@@ -1,0 +1,244 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║          🎯 TECHHIRE - ¡EMPIEZA AQUÍ! 🚀                    ║
+║                                                               ║
+║   Sistema de Evaluación de Candidatos TIC - 100% Listo      ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════
+  ⚡ EJECUTAR LA APLICACIÓN (ELIGE UNO)
+═══════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────┐
+│ FORMA 1: AUTOMÁTICA (RECOMENDADO) ⭐⭐⭐⭐⭐              │
+└─────────────────────────────────────────────────────────────┘
+
+  WINDOWS:
+    → Doble click: instalar-y-ejecutar.bat
+
+  MAC/LINUX:
+    → Terminal: bash instalar-y-ejecutar.sh
+
+  ¡Se abre automáticamente en tu navegador!
+
+
+┌─────────────────────────────────────────────────────────────┐
+│ FORMA 2: MANUAL (2 COMANDOS) ⭐⭐⭐                        │
+└─────────────────────────────────────────────────────────────┘
+
+  Abre terminal/CMD aquí y ejecuta:
+
+    npm install
+    npm start
+
+  Abre: http://localhost:3000
+
+
+═══════════════════════════════════════════════════════════════
+  📚 DOCUMENTACIÓN ESENCIAL
+═══════════════════════════════════════════════════════════════
+
+Antes de usar el sistema, LEE:
+
+  1. COMO_EJECUTAR.txt                  ⭐⭐⭐⭐⭐
+     → Cómo ejecutar localmente
+
+  2. docs/GUIA_EVALUACION_COMPETENCIAS_TIC.md  ⭐⭐⭐⭐⭐
+     → Criterios de evaluación completos
+     → Ejemplos de respuestas buenas y malas
+     → Metodología STAR explicada
+
+  3. INSTALACION_RAPIDA.txt             ⭐⭐⭐
+     → Detalles técnicos de instalación
+
+Para GitHub:
+
+  4. PASOS_GITHUB_SIMPLE.txt            ⭐⭐⭐⭐⭐
+     → Cómo subir el proyecto a GitHub
+
+
+═══════════════════════════════════════════════════════════════
+  📂 ESTRUCTURA DEL PROYECTO
+═══════════════════════════════════════════════════════════════
+
+techhire-sistema-entrevistas/
+├── 📁 public/
+│   └── index.html                      (Página HTML principal)
+├── 📁 src/
+│   ├── App.jsx                         (Componente principal)
+│   ├── App.js                          (Wrapper)
+│   ├── index.js                        (Entry point)
+│   └── index.css                       (Estilos Tailwind)
+├── 📁 docs/
+│   └── GUIA_EVALUACION_COMPETENCIAS_TIC.md
+├── 📄 package.json                     (Dependencias)
+├── 📄 tailwind.config.js               (Config Tailwind)
+├── 📄 .gitignore                       (Archivos ignorados)
+├── 📄 README.md                        (Documentación)
+├── 🚀 instalar-y-ejecutar.sh          (Script Linux/Mac)
+├── 🚀 instalar-y-ejecutar.bat         (Script Windows)
+└── 📖 [Archivos de documentación]
+
+
+═══════════════════════════════════════════════════════════════
+  ✨ ¿QUÉ INCLUYE EL SISTEMA?
+═══════════════════════════════════════════════════════════════
+
+✅ 7 Competencias por nivel (14 total)
+   • Pensamiento Analítico
+   • Aprendizaje Continuo / Manejo de Conflictos
+   • Manejo Digital
+   • Trabajo en Equipo / Liderazgo
+   • Adaptabilidad / Planificación
+   • Proactividad / Relaciones Interpersonales
+   • 🆕 Pensamiento Lateral (NUEVO!)
+
+✅ 21 preguntas STAR por nivel (42 total)
+
+✅ Metodología STAR completa
+   • Situación
+   • Tarea
+   • Acción
+   • Resultado
+
+✅ Panel de ayuda contextual
+   • Qué evaluar en cada pregunta
+   • Ejemplos de respuestas excelentes (5/5)
+   • Ejemplos de respuestas deficientes (1/5)
+
+✅ Sistema de puntuación profesional
+   • Escala 1-5 con criterios detallados
+   • Puntuación automática 0-100
+   • Recomendaciones automáticas
+
+✅ Responsive 100%
+   • Funciona en móvil, tablet y desktop
+
+✅ Funcionalidades extras
+   • Timer en tiempo real
+   • Historial de entrevistas
+   • Generación de reportes
+   • Observaciones del evaluador
+
+
+═══════════════════════════════════════════════════════════════
+  🎯 FLUJO DE USO
+═══════════════════════════════════════════════════════════════
+
+1. Ejecutar aplicación (ver arriba ⬆️)
+2. Ingresar datos del candidato
+3. Seleccionar si tiene experiencia o no
+4. Realizar entrevista (7 competencias × 3 preguntas)
+5. Ver puntuación final y recomendación
+6. Descargar reporte
+7. Comparar con otros candidatos en historial
+
+
+═══════════════════════════════════════════════════════════════
+  🌐 PONER EN LÍNEA (DEPLOY)
+═══════════════════════════════════════════════════════════════
+
+VERCEL (Más fácil - Gratis):
+
+  npm install -g vercel
+  vercel
+
+  Tu URL: https://tu-proyecto.vercel.app
+
+
+NETLIFY (Alternativa - Gratis):
+
+  npm run build
+  
+  Arrastra carpeta /build a:
+  https://app.netlify.com/drop
+
+
+═══════════════════════════════════════════════════════════════
+  📤 SUBIR A GITHUB
+═══════════════════════════════════════════════════════════════
+
+Lee: PASOS_GITHUB_SIMPLE.txt
+
+O ejecuta rápidamente:
+
+  git init
+  git add .
+  git commit -m "Initial commit: TechHire"
+  git branch -M main
+  git remote add origin https://github.com/TU_USUARIO/techhire.git
+  git push -u origin main
+
+
+═══════════════════════════════════════════════════════════════
+  ❓ REQUISITOS
+═══════════════════════════════════════════════════════════════
+
+NECESITAS:
+  ✓ Node.js 16+ → https://nodejs.org (versión LTS)
+  ✓ npm (viene con Node.js)
+  ✓ Navegador web moderno
+
+VERIFICAR INSTALACIÓN:
+  node --version
+  npm --version
+
+
+═══════════════════════════════════════════════════════════════
+  🐛 PROBLEMAS COMUNES
+═══════════════════════════════════════════════════════════════
+
+❌ "node no se reconoce"
+   ✅ Instala Node.js → https://nodejs.org
+
+❌ "Could not find index.html"
+   ✅ Verifica que tienes: public/index.html
+
+❌ "Module not found: lucide-react"
+   ✅ Ejecuta: npm install
+
+❌ Puerto 3000 ocupado
+   ✅ Ejecuta: PORT=3001 npm start
+
+❌ Pantalla blanca
+   ✅ Abre consola del navegador (F12)
+   ✅ Verifica errores
+   ✅ Ejecuta: npm install
+
+
+═══════════════════════════════════════════════════════════════
+  📞 SOPORTE
+═══════════════════════════════════════════════════════════════
+
+MÁS INFORMACIÓN:
+  → COMO_EJECUTAR.txt (instrucciones simples)
+  → INSTALACION_RAPIDA.txt (detalles técnicos)
+  → README.md (documentación completa)
+
+GUÍA DE EVALUACIÓN:
+  → docs/GUIA_EVALUACION_COMPETENCIAS_TIC.md
+
+GITHUB:
+  → PASOS_GITHUB_SIMPLE.txt
+
+
+═══════════════════════════════════════════════════════════════
+  🎉 ¡LISTO PARA EMPEZAR!
+═══════════════════════════════════════════════════════════════
+
+PASOS INMEDIATOS:
+
+  1. ✅ Ejecuta la aplicación (ver arriba)
+  2. ✅ Prueba con un candidato ficticio
+  3. ✅ Lee la guía de evaluación
+  4. ✅ Úsala en entrevistas reales
+  5. ✅ Comparte feedback
+
+
+═══════════════════════════════════════════════════════════════
+
+🚀 Desarrollado con ❤️  para mejorar la selección de talento TIC
+
+═══════════════════════════════════════════════════════════════

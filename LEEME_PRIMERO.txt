@@ -1,0 +1,210 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║   🎯 TECHHIRE - SISTEMA DE EVALUACIÓN DE CANDIDATOS TIC     ║
+║                                                               ║
+║   Sistema profesional basado en metodología STAR             ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📦 CONTENIDO DEL PAQUETE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 ARCHIVOS PRINCIPALES:
+  ├── sistema-entrevistas-tic-completo.jsx   [45 KB] ⭐ Componente React principal
+  ├── GUIA_EVALUACION_COMPETENCIAS_TIC.md    [50 KB] ⭐ Guía completa de evaluación
+  └── package.json                            [1.2 KB] Dependencias del proyecto
+
+📚 DOCUMENTACIÓN:
+  ├── README.md                               [7.2 KB] Documentación principal
+  ├── LEEME_PRIMERO.txt                               Este archivo
+  ├── PASOS_GITHUB_SIMPLE.txt                 [7.5 KB] ⭐ Guía simple para GitHub
+  ├── SETUP_GITHUB.md                         [4.6 KB] Configuración avanzada
+  └── CONTRIBUTING.md                         [3.8 KB] Guía para contribuidores
+
+🔧 SCRIPTS DE CONFIGURACIÓN:
+  ├── comandos-git.sh                         [2.3 KB] Script Linux/Mac
+  └── comandos-git.bat                        [1.8 KB] Script Windows
+
+⚙️  ARCHIVOS DE CONFIGURACIÓN:
+  ├── .gitignore                              [290 B]  Archivos a ignorar en Git
+  └── LICENSE                                 [1.1 KB] Licencia MIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 INICIO RÁPIDO (3 OPCIONES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌─────────────────────────────────────────────────────────────┐
+│ OPCIÓN 1: GUÍA SIMPLE PASO A PASO (RECOMENDADO)           │
+└─────────────────────────────────────────────────────────────┘
+
+👉 Abre: PASOS_GITHUB_SIMPLE.txt
+
+Este archivo tiene instrucciones detalladas y fáciles de seguir.
+¡Perfecto si es tu primera vez usando Git/GitHub!
+
+
+┌─────────────────────────────────────────────────────────────┐
+│ OPCIÓN 2: SCRIPT AUTOMÁTICO                                │
+└─────────────────────────────────────────────────────────────┘
+
+WINDOWS:
+  1. Doble click en: comandos-git.bat
+  2. Sigue las instrucciones en pantalla
+
+LINUX/MAC:
+  1. Abre terminal en esta carpeta
+  2. Ejecuta: bash comandos-git.sh
+  3. Sigue las instrucciones en pantalla
+
+
+┌─────────────────────────────────────────────────────────────┐
+│ OPCIÓN 3: COMANDOS MANUALES                                │
+└─────────────────────────────────────────────────────────────┘
+
+Para usuarios con experiencia en Git:
+👉 Ver: SETUP_GITHUB.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ CARACTERÍSTICAS DEL SISTEMA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ 7 Competencias Evaluadas (21 preguntas STAR)
+   • Pensamiento Analítico (Técnico/Avanzado)
+   • Aprendizaje Continuo / Manejo de Conflictos
+   • Manejo Digital (Básico/Avanzado)
+   • Trabajo en Equipo / Liderazgo Técnico
+   • Adaptabilidad / Planificación
+   • Proactividad / Relaciones Interpersonales
+   • Pensamiento Lateral (Nuevo!) 🆕
+
+✅ Diferenciación por Experiencia
+   • Practicantes (sin experiencia laboral)
+   • Profesionales (con experiencia)
+
+✅ Panel de Ayuda Contextual
+   • Qué evaluar en cada pregunta
+   • Ejemplos de respuesta excelente (5/5)
+   • Ejemplos de respuesta deficiente (1/5)
+   • Comportamientos observables
+
+✅ Sistema de Puntuación Profesional
+   • Escala 1-5 con criterios explícitos
+   • Cálculo automático de puntuación final
+   • Recomendaciones automáticas
+
+✅ Totalmente Responsive
+   • Funciona en móviles, tablets y desktop
+   • Interfaz adaptativa
+
+✅ Funcionalidades Adicionales
+   • Timer en tiempo real
+   • Historial persistente (localStorage)
+   • Generación de reportes TXT
+   • Observaciones adicionales del evaluador
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎓 METODOLOGÍA STAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Cada pregunta evalúa cuatro componentes:
+
+  S - SITUACIÓN
+      Contexto específico del problema técnico
+
+  T - TAREA
+      Rol y responsabilidad del candidato
+
+  A - ACCIÓN
+      Pasos concretos con herramientas específicas
+
+  R - RESULTADO
+      Impacto medible y aprendizajes obtenidos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 ESCALAS DE EVALUACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PUNTUACIÓN POR PREGUNTA (1-5):
+  5 = Excelente    - Supera expectativas
+  4 = Muy Bueno    - Cumple expectativas completamente
+  3 = Bueno        - Cumple expectativas básicas
+  2 = Regular      - Bajo expectativas
+  1 = Deficiente   - No cumple expectativas
+
+PUNTUACIÓN FINAL (0-100):
+  85-100 = ALTAMENTE RECOMENDADO ✅
+  70-84  = RECOMENDADO ✔️
+  55-69  = RECOMENDADO CON RESERVAS ⚠️
+  0-54   = NO RECOMENDADO ❌
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 REQUISITOS TÉCNICOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para ejecutar el proyecto localmente:
+
+  ✓ Node.js 16 o superior
+  ✓ npm o yarn
+  ✓ Dependencias:
+    • react ^18.2.0
+    • react-dom ^18.2.0
+    • lucide-react ^0.263.1
+    • tailwindcss ^3.3.0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 SOPORTE Y DOCUMENTACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 Documentación Completa:
+   → README.md
+
+🎯 Guía de Evaluación Detallada:
+   → GUIA_EVALUACION_COMPETENCIAS_TIC.md
+   (50 KB de criterios, ejemplos y mejores prácticas)
+
+🐛 Reportar Problemas:
+   → Crea un issue en GitHub una vez subido el proyecto
+
+🤝 Contribuir:
+   → CONTRIBUTING.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚡ PRÓXIMOS PASOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. 📖 Lee PASOS_GITHUB_SIMPLE.txt
+2. 🚀 Sube tu proyecto a GitHub
+3. 🎨 Personaliza el README con tu información
+4. 📢 Comparte tu proyecto
+5. ⭐ ¡Recibe feedback de la comunidad!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 TIPS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  Reemplaza "TU_USUARIO" en todos los comandos con tu nombre
+    de usuario real de GitHub
+
+⚠️  Si GitHub pide contraseña, necesitas crear un Personal Access
+    Token (ver PASOS_GITHUB_SIMPLE.txt)
+
+⚠️  No olvides agregar Topics al repositorio para mejor visibilidad
+
+⚠️  Lee la GUIA_EVALUACION_COMPETENCIAS_TIC.md antes de usar el
+    sistema por primera vez
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 ¡LISTO PARA EMPEZAR!
+
+Desarrollado con ❤️ para mejorar los procesos de selección TIC
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
